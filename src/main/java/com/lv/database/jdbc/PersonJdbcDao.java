@@ -1,6 +1,6 @@
 package com.lv.database.jdbc;
 
-import com.lv.database.entity.Person;
+import com.lv.database.jdbc.entity.Person;
 import org.springframework.jdbc.core.BeanPropertyRowMapper;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowMapper;

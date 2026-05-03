@@ -1,6 +1,6 @@
 package com.lv.database;
 
-import com.lv.database.entity.Person;
+import com.lv.database.jdbc.entity.Person;
 import com.lv.database.jdbc.PersonJdbcDao;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -11,17 +11,17 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import java.util.Date;
 
 @SpringBootApplication
-public class JdbcJpaApplication implements CommandLineRunner {
+public class JdbcTemplateApplication implements CommandLineRunner {
     private final Logger log = LoggerFactory.getLogger(this.getClass());
 
     private final PersonJdbcDao dao;
 
-    public JdbcJpaApplication(PersonJdbcDao dao) {
+    public JdbcTemplateApplication(PersonJdbcDao dao) {
         this.dao = dao;
     }
 
     public static void main(String[] args) {
-        SpringApplication.run(JdbcJpaApplication.class, args);
+        SpringApplication.run(JdbcTemplateApplication.class, args);
     }
 
     @Override

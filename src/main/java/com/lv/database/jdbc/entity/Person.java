@@ -1,4 +1,4 @@
-package com.lv.database.entity;
+package com.lv.database.jdbc.entity;
 
 import java.util.Date;
 
