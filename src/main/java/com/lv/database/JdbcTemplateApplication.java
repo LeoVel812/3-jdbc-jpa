@@ -10,7 +10,11 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 import java.util.Date;
 
-@SpringBootApplication
+//To test JdbcTemplate:
+// 1. Uncomment table creation on data.sql
+// 2. Uncomment @Repository in PersonJdbcDao
+// 3. Uncomment the following annotation:
+//@SpringBootApplication
 public class JdbcTemplateApplication implements CommandLineRunner {
     private final Logger log = LoggerFactory.getLogger(this.getClass());
 
